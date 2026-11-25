@@ -1,2 +1,2 @@
-# Zanyantno
+# Zanyatno
 Описание проекта - мобильного приложения Zanyatno
